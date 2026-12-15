@@ -1,64 +1,62 @@
 {
-  "run_at": "2026-12-14T18:01:06.359723+00:00",
+  "run_at": "2026-12-15T10:21:06.779042+00:00",
   "new_listings": [],
   "halted": [],
   "surges": [
     {
       "symbol": "MIRAUSDT",
-      "volume_vs_30d": 49.4,
-      "price_7d_pct": 47.8,
-      "volume_24h_usdt": 18403271
+      "volume_vs_30d": 23.2,
+      "price_7d_pct": 26.0,
+      "volume_24h_usdt": 23988528
     },
     {
-      "symbol": "SAPIENUSDT",
+      "symbol": "BANKUSDT",
       "volume_vs_30d": 10.6,
-      "price_7d_pct": 35.3,
-      "volume_24h_usdt": 12215604
-    },
-    {
-      "symbol": "KAIAUSDT",
-      "volume_vs_30d": 5.6,
-      "price_7d_pct": 9.8,
-      "volume_24h_usdt": 3833952
+      "price_7d_pct": 22.3,
+      "volume_24h_usdt": 6270839
     },
     {
       "symbol": "EDENUSDT",
-      "volume_vs_30d": 5.4,
-      "price_7d_pct": 319.2,
-      "volume_24h_usdt": 43047089
+      "volume_vs_30d": 7.2,
+      "price_7d_pct": 29.1,
+      "volume_24h_usdt": 70781922
     },
     {
-      "symbol": "INITUSDT",
-      "volume_vs_30d": 5.4,
-      "price_7d_pct": 42.9,
-      "volume_24h_usdt": 39458878
-    },
-    {
-      "symbol": "EWYBUSDT",
-      "volume_vs_30d": 5.2,
-      "price_7d_pct": -1.8,
-      "volume_24h_usdt": 11066065
-    },
-    {
-      "symbol": "WOOUSDT",
-      "volume_vs_30d": 4.4,
-      "price_7d_pct": 39.2,
-      "volume_24h_usdt": 3828867
+      "symbol": "CFGUSDT",
+      "volume_vs_30d": 6.1,
+      "price_7d_pct": 11.9,
+      "volume_24h_usdt": 7754039
     },
     {
       "symbol": "ACTUSDT",
-      "volume_vs_30d": 4.0,
-      "price_7d_pct": -23.5,
-      "volume_24h_usdt": 5207372
+      "volume_vs_30d": 4.3,
+      "price_7d_pct": -34.4,
+      "volume_24h_usdt": 6196503
+    },
+    {
+      "symbol": "SAPIENUSDT",
+      "volume_vs_30d": 3.7,
+      "price_7d_pct": 32.9,
+      "volume_24h_usdt": 5677477
+    },
+    {
+      "symbol": "ERAUSDT",
+      "volume_vs_30d": 3.6,
+      "price_7d_pct": 2.7,
+      "volume_24h_usdt": 6669259
+    },
+    {
+      "symbol": "INITUSDT",
+      "volume_vs_30d": 3.2,
+      "price_7d_pct": 5.8,
+      "volume_24h_usdt": 26538866
     }
   ],
   "unlocks": [],
   "redflags": [],
   "fear_greed": {
-    "value": 6,
+    "value": 5,
     "label": "Extreme Fear"
   },
-  "notes": [
-    "exchange list unavailable: market data: [Errno 54] Connection reset by peer"
-  ]
+  "notes": []
 }
