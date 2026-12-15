@@ -1,55 +1,61 @@
 {
-  "run_at": "2026-12-15T10:21:06.779042+00:00",
+  "run_at": "2026-12-15T23:18:02.718603+00:00",
   "new_listings": [],
   "halted": [],
   "surges": [
     {
-      "symbol": "MIRAUSDT",
-      "volume_vs_30d": 23.2,
-      "price_7d_pct": 26.0,
-      "volume_24h_usdt": 23988528
+      "symbol": "FRAXUSDT",
+      "volume_vs_30d": 57.3,
+      "price_7d_pct": 65.9,
+      "volume_24h_usdt": 6554189
+    },
+    {
+      "symbol": "ARKUSDT",
+      "volume_vs_30d": 38.1,
+      "price_7d_pct": 37.5,
+      "volume_24h_usdt": 13641023
     },
     {
       "symbol": "BANKUSDT",
-      "volume_vs_30d": 10.6,
-      "price_7d_pct": 22.3,
-      "volume_24h_usdt": 6270839
-    },
-    {
-      "symbol": "EDENUSDT",
-      "volume_vs_30d": 7.2,
-      "price_7d_pct": 29.1,
-      "volume_24h_usdt": 70781922
+      "volume_vs_30d": 17.3,
+      "price_7d_pct": 4.5,
+      "volume_24h_usdt": 10178728
     },
     {
       "symbol": "CFGUSDT",
-      "volume_vs_30d": 6.1,
-      "price_7d_pct": 11.9,
-      "volume_24h_usdt": 7754039
+      "volume_vs_30d": 11.9,
+      "price_7d_pct": 17.0,
+      "volume_24h_usdt": 15146378
     },
     {
-      "symbol": "ACTUSDT",
-      "volume_vs_30d": 4.3,
-      "price_7d_pct": -34.4,
-      "volume_24h_usdt": 6196503
+      "symbol": "MIRAUSDT",
+      "volume_vs_30d": 8.4,
+      "price_7d_pct": 13.1,
+      "volume_24h_usdt": 8672921
     },
     {
-      "symbol": "SAPIENUSDT",
-      "volume_vs_30d": 3.7,
-      "price_7d_pct": 32.9,
-      "volume_24h_usdt": 5677477
+      "symbol": "EDENUSDT",
+      "volume_vs_30d": 5.6,
+      "price_7d_pct": -30.7,
+      "volume_24h_usdt": 55389095
+    },
+    {
+      "symbol": "DRAMBUSDT",
+      "volume_vs_30d": 3.9,
+      "price_7d_pct": -2.9,
+      "volume_24h_usdt": 5227011
+    },
+    {
+      "symbol": "MEMEUSDT",
+      "volume_vs_30d": 3.8,
+      "price_7d_pct": 0.0,
+      "volume_24h_usdt": 11407766
     },
     {
       "symbol": "ERAUSDT",
-      "volume_vs_30d": 3.6,
-      "price_7d_pct": 2.7,
-      "volume_24h_usdt": 6669259
-    },
-    {
-      "symbol": "INITUSDT",
       "volume_vs_30d": 3.2,
-      "price_7d_pct": 5.8,
-      "volume_24h_usdt": 26538866
+      "price_7d_pct": -0.6,
+      "volume_24h_usdt": 5836391
     }
   ],
   "unlocks": [],
@@ -58,5 +64,7 @@
     "value": 5,
     "label": "Extreme Fear"
   },
-  "notes": []
+  "notes": [
+    "First run: saved 757 USDT pairs as the baseline. New listings are reported from the next run."
+  ]
 }
