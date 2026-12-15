@@ -23,3 +23,19 @@
 - tokenomist.ai: weekly unlock digest, Dec 7–13 2026
 - bittime.com: EDEN price surge article (Dec 10)
 - crypto.news / coinranking.com: Binance Monad listing
+
+---
+
+## Second run, 01:35 UTC (same Dublin day)
+
+**Cards: still 0.**
+
+- **What changed:** some pages open now. CoinMarketCap and Binance price pages loaded, but CoinGecko still returns 403. The status file is from 01:20 UTC: kill switch off, 50.00 USDT, no bets. The shortlist file was rewritten at 01:20, but its run_at is still 2026-12-14 18:01 UTC (about 7.5 hours old), and the exchange list is still unavailable. The feedback folder doesn't exist yet, so there are no refusals to learn from.
+- **Prices seen:** EDEN $0.1497, +11% in 24h (coinmarketcap.com/currencies/openeden, no timestamp on the page). INIT $0.1629, +5.9% in 24h (binance.com/en/price/initia, updated 00:36 UTC Dec 15).
+- **Rejected:**
+  - **INIT:** the volume spike has no dated upside catalyst. Recent news is negative: a security pause on Oct 23 with a reported unauthorised mint, the head of growth leaving, and Circle ending native USDC on Noble on Jan 12 2027. No 3:1 mechanism.
+  - **EDEN:** this is chasing a run of about 300% in 7 days, and the next dated event is a supply unlock (Dec 30). That works against a long.
+  - **MIRA, SAPIEN, KAIA, WOO, ACT, EWYB:** I found no dated December catalyst. Search results were old or undated.
+  - **Binance listings:** nothing new in USDT. Monad listed Dec 2 and is old news. A Dec 16 item is reportedly only new USD-stablecoin pairs for DOGE, SUI and XRP, which is not a catalyst. Binance delists GLMR, GNS, HEI and MOVR on Dec 22, and those are not longs.
+  - **Unlocks:** the December unlock lists (HYPE, WET, MemeCore and others) are supply events, so they are bearish for a long. Fear & Greed is 6.
+- **Sources:** coinmarketcap.com/currencies/openeden/ and binance.com/en/price/initia (both opened). The rest are search results only: beincrypto.com (second-week December unlocks), tokenomist.ai unlock digests, thecryptobasic.com (Monad listing, Dec 2), bitcoinworld.co.in (Binance delistings Dec 8; new pairs), coinmarketcap.com/cmc-ai/initia/latest-updates.
