@@ -39,3 +39,19 @@
   - **Binance listings:** nothing new in USDT. Monad listed Dec 2 and is old news. A Dec 16 item is reportedly only new USD-stablecoin pairs for DOGE, SUI and XRP, which is not a catalyst. Binance delists GLMR, GNS, HEI and MOVR on Dec 22, and those are not longs.
   - **Unlocks:** the December unlock lists (HYPE, WET, MemeCore and others) are supply events, so they are bearish for a long. Fear & Greed is 6.
 - **Sources:** coinmarketcap.com/currencies/openeden/ and binance.com/en/price/initia (both opened). The rest are search results only: beincrypto.com (second-week December unlocks), tokenomist.ai unlock digests, thecryptobasic.com (Monad listing, Dec 2), bitcoinworld.co.in (Binance delistings Dec 8; new pairs), coinmarketcap.com/cmc-ai/initia/latest-updates.
+
+---
+
+## Third run, 05:37 UTC (same Dublin day)
+
+**Cards: still 0.**
+
+- **What changed:** the CoinGecko API works from the cloud now (it was blocked earlier). Status is from 02:20 UTC: kill switch off, 50.00 USDT, no bets. The shortlist run_at is still 2026-12-14 18:01 UTC, about 11.5 hours old, so it is **stale**. The exchange list is still unavailable. The feedback folder still doesn't exist, so there are no refusals to learn from yet.
+- **Prices (api.coingecko.com simple/price, last updated about 05:37 UTC):** EDEN $0.1731 (+21% in 24h), INIT $0.1631 (+43% in 24h), KAIA $0.0267 (+0.6%), WOO $0.0121 (−3.2%). For SAPIEN, CoinGecko returned a stale or wrong id, so I have no usable price.
+- **Rejected:**
+  - **EDEN, INIT:** these are still parabolic moves with no dated upside catalyst. EDEN has a supply unlock on Dec 30. Buying now is chasing, and a stop placed sensibly below support makes a 3:1 target implausible.
+  - **KAIA, WOO, MIRA, SAPIEN, ACT, EWYB:** I found no dated catalyst.
+  - **Binance listings:** KGST/USDT reportedly starts Dec 24, but KGST is a stablecoin pegged to a fiat currency, so it can't be a long. Nothing else is new.
+  - **TGEs/airdrops:** Teneo's sale runs Dec 15–18, but its TGE is in Q1 2027 and it isn't on Binance. Wire, Variational and Extended have no fixed dates and no Binance spot pair.
+- **Backdrop:** Fear & Greed is 6 (Extreme Fear). With no edge, zero cards is the right answer.
+- **Sources:** api.coingecko.com/api/v3/simple/price (opened). The rest are search results only: finance.yahoo.com and cryptorank.io (KGST listing), bitrue.com and bittime.com (December 2026 TGE lists), airdropalert.com (December 2026 calendar).
