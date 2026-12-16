@@ -1,0 +1,73 @@
+{
+  "cards": [
+    {
+      "area": "momentum",
+      "symbol": "FRAXUSDT",
+      "mechanism": "Rule-based momentum after a volume surge.",
+      "catalyst": "momentum: volume 57.3x its 30-day average, 65.9% over 7 days",
+      "catalyst_date": "2026-12-15",
+      "entry": {
+        "type": "market"
+      },
+      "invalidation_price": 0.252542,
+      "target_price": 0.336722,
+      "time_limit_days": 5,
+      "sources": [
+        "https://api.coingecko.com/api/v3/simple/price?ids=frax-share&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
+        "https://www.binance.com/en/price/frax-share",
+        "https://dropstab.com/coins/frax-share/vesting"
+      ],
+      "author": "claude",
+      "confidence": 0.4,
+      "notes": "price used: 0.280602 USD from https://api.coingecko.com/api/v3/simple/price?ids=frax-share&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true (last_updated 2026-12-16 05:38:52 UTC, checked 05:39 UTC)\nunlock: none found\nVesting schedule on dropstab ended in 2023; no upcoming unlock listed. Binance price page links FRAX_USDT spot market; no delisting notice found.",
+      "price": 0.280602,
+      "shortlist_run_at": "2026-12-15T23:18:02.718603+00:00"
+    },
+    {
+      "area": "momentum",
+      "symbol": "ARKUSDT",
+      "mechanism": "Rule-based momentum after a volume surge.",
+      "catalyst": "momentum: volume 38.1x its 30-day average, 37.5% over 7 days",
+      "catalyst_date": "2026-12-15",
+      "entry": {
+        "type": "market"
+      },
+      "invalidation_price": 0.119393,
+      "target_price": 0.159191,
+      "time_limit_days": 5,
+      "sources": [
+        "https://api.coingecko.com/api/v3/simple/price?ids=ark&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
+        "https://www.binance.com/en/price/ark",
+        "https://dropstab.com/coins/ark/vesting"
+      ],
+      "author": "claude",
+      "confidence": 0.4,
+      "notes": "price used: 0.132659 USD from https://api.coingecko.com/api/v3/simple/price?ids=ark&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true (last_updated 2026-12-16 05:38:52 UTC, checked 05:39 UTC)\nunlock: none found\ndropstab shows 100% of supply circulating; no vesting schedule. Binance price page links ARK_USDT spot market; no delisting notice found.",
+      "price": 0.132659,
+      "shortlist_run_at": "2026-12-15T23:18:02.718603+00:00"
+    },
+    {
+      "area": "momentum",
+      "symbol": "BANKUSDT",
+      "mechanism": "Rule-based momentum after a volume surge.",
+      "catalyst": "momentum: volume 17.3x its 30-day average, 4.5% over 7 days",
+      "catalyst_date": "2026-12-15",
+      "entry": {
+        "type": "market"
+      },
+      "invalidation_price": 0.01056434,
+      "target_price": 0.01408579,
+      "time_limit_days": 5,
+      "sources": [
+        "https://api.coingecko.com/api/v3/simple/price?ids=lorenzo-protocol&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
+        "https://www.binance.com/en/price/lorenzo-protocol",
+        "https://dropstab.com/coins/lorenzo-protocol/vesting"
+      ],
+      "author": "claude",
+      "confidence": 0.35,
+      "notes": "price used: 0.01173816 USD from https://api.coingecko.com/api/v3/simple/price?ids=lorenzo-protocol&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true (last_updated 2026-12-16 05:38:52 UTC, checked 05:39 UTC)\nunlock: none found\nApproved unlock sites gave no date (tokenomist/cryptorank 403, dropstab no schedule). Search snippets suggest monthly investor/team unlocks, so treat 'none found' as unconfirmed. Binance price page links BANK_USDT spot market; no delisting notice found.",
+      "price": 0.01173816,
+      "shortlist_run_at": "2026-12-15T23:18:02.718603+00:00"
+    }
+  ]
+}
