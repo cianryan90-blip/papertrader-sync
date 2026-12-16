@@ -1,70 +1,74 @@
 {
-  "run_at": "2026-12-15T23:18:02.718603+00:00",
-  "new_listings": [],
-  "halted": [],
+  "run_at": "2026-12-16T14:21:11.527159+00:00",
+  "new_listings": [
+    "BYDBUSDT",
+    "GIGADEVBUSDT",
+    "POPMARTBUSDT"
+  ],
+  "halted": [
+    "PNUTUSDT"
+  ],
   "surges": [
     {
       "symbol": "FRAXUSDT",
-      "volume_vs_30d": 57.3,
-      "price_7d_pct": 65.9,
-      "volume_24h_usdt": 6554189
+      "volume_vs_30d": 34.2,
+      "price_7d_pct": 77.1,
+      "volume_24h_usdt": 14921052
+    },
+    {
+      "symbol": "VTHOUSDT",
+      "volume_vs_30d": 29.1,
+      "price_7d_pct": 4.5,
+      "volume_24h_usdt": 6778125
     },
     {
       "symbol": "ARKUSDT",
-      "volume_vs_30d": 38.1,
-      "price_7d_pct": 37.5,
-      "volume_24h_usdt": 13641023
+      "volume_vs_30d": 27.4,
+      "price_7d_pct": 33.5,
+      "volume_24h_usdt": 18415338
     },
     {
-      "symbol": "BANKUSDT",
-      "volume_vs_30d": 17.3,
-      "price_7d_pct": 4.5,
-      "volume_24h_usdt": 10178728
+      "symbol": "CFXUSDT",
+      "volume_vs_30d": 9.6,
+      "price_7d_pct": 16.6,
+      "volume_24h_usdt": 10032474
+    },
+    {
+      "symbol": "PNUTUSDT",
+      "volume_vs_30d": 6.7,
+      "price_7d_pct": -66.0,
+      "volume_24h_usdt": 6210593
     },
     {
       "symbol": "CFGUSDT",
-      "volume_vs_30d": 11.9,
-      "price_7d_pct": 17.0,
-      "volume_24h_usdt": 15146378
+      "volume_vs_30d": 4.8,
+      "price_7d_pct": 6.7,
+      "volume_24h_usdt": 8522035
     },
     {
-      "symbol": "MIRAUSDT",
-      "volume_vs_30d": 8.4,
-      "price_7d_pct": 13.1,
-      "volume_24h_usdt": 8672921
+      "symbol": "BEAMXUSDT",
+      "volume_vs_30d": 4.5,
+      "price_7d_pct": 0.4,
+      "volume_24h_usdt": 6434165
     },
     {
-      "symbol": "EDENUSDT",
-      "volume_vs_30d": 5.6,
-      "price_7d_pct": -30.7,
-      "volume_24h_usdt": 55389095
-    },
-    {
-      "symbol": "DRAMBUSDT",
+      "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
       "volume_vs_30d": 3.9,
-      "price_7d_pct": -2.9,
-      "volume_24h_usdt": 5227011
+      "price_7d_pct": -1.4,
+      "volume_24h_usdt": 8066702
     },
     {
-      "symbol": "MEMEUSDT",
+      "symbol": "BARDUSDT",
       "volume_vs_30d": 3.8,
-      "price_7d_pct": 0.0,
-      "volume_24h_usdt": 11407766
-    },
-    {
-      "symbol": "ERAUSDT",
-      "volume_vs_30d": 3.2,
-      "price_7d_pct": -0.6,
-      "volume_24h_usdt": 5836391
+      "price_7d_pct": 44.8,
+      "volume_24h_usdt": 7879675
     }
   ],
   "unlocks": [],
   "redflags": [],
   "fear_greed": {
-    "value": 5,
+    "value": 6,
     "label": "Extreme Fear"
   },
-  "notes": [
-    "First run: saved 757 USDT pairs as the baseline. New listings are reported from the next run."
-  ]
+  "notes": []
 }
