@@ -1,37 +1,25 @@
 {
-  "run_at": "2026-12-16T14:21:11.527159+00:00",
-  "new_listings": [
-    "BYDBUSDT",
-    "GIGADEVBUSDT",
-    "POPMARTBUSDT"
-  ],
-  "halted": [
-    "PNUTUSDT"
-  ],
+  "run_at": "2026-12-17T15:45:42.180538+00:00",
+  "new_listings": [],
+  "halted": [],
   "surges": [
     {
+      "symbol": "NOTUSDT",
+      "volume_vs_30d": 77.5,
+      "price_7d_pct": 38.0,
+      "volume_24h_usdt": 21507044
+    },
+    {
+      "symbol": "EGLDUSDT",
+      "volume_vs_30d": 21.7,
+      "price_7d_pct": 23.4,
+      "volume_24h_usdt": 6662292
+    },
+    {
       "symbol": "FRAXUSDT",
-      "volume_vs_30d": 34.2,
-      "price_7d_pct": 77.1,
-      "volume_24h_usdt": 14921052
-    },
-    {
-      "symbol": "VTHOUSDT",
-      "volume_vs_30d": 29.1,
-      "price_7d_pct": 4.5,
-      "volume_24h_usdt": 6778125
-    },
-    {
-      "symbol": "ARKUSDT",
-      "volume_vs_30d": 27.4,
-      "price_7d_pct": 33.5,
-      "volume_24h_usdt": 18415338
-    },
-    {
-      "symbol": "CFXUSDT",
-      "volume_vs_30d": 9.6,
-      "price_7d_pct": 16.6,
-      "volume_24h_usdt": 10032474
+      "volume_vs_30d": 8.5,
+      "price_7d_pct": 113.0,
+      "volume_24h_usdt": 6828810
     },
     {
       "symbol": "PNUTUSDT",
@@ -40,34 +28,28 @@
       "volume_24h_usdt": 6210593
     },
     {
-      "symbol": "CFGUSDT",
-      "volume_vs_30d": 4.8,
-      "price_7d_pct": 6.7,
-      "volume_24h_usdt": 8522035
+      "symbol": "FLOKIUSDT",
+      "volume_vs_30d": 5.8,
+      "price_7d_pct": 5.5,
+      "volume_24h_usdt": 4329701
     },
     {
-      "symbol": "BEAMXUSDT",
-      "volume_vs_30d": 4.5,
-      "price_7d_pct": 0.4,
-      "volume_24h_usdt": 6434165
+      "symbol": "MOVRUSDT",
+      "volume_vs_30d": 4.6,
+      "price_7d_pct": -38.5,
+      "volume_24h_usdt": 4512385
     },
     {
-      "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
-      "volume_vs_30d": 3.9,
-      "price_7d_pct": -1.4,
-      "volume_24h_usdt": 8066702
-    },
-    {
-      "symbol": "BARDUSDT",
-      "volume_vs_30d": 3.8,
-      "price_7d_pct": 44.8,
-      "volume_24h_usdt": 7879675
+      "symbol": "FFUSDT",
+      "volume_vs_30d": 3.1,
+      "price_7d_pct": 2.3,
+      "volume_24h_usdt": 10813125
     }
   ],
   "unlocks": [],
   "redflags": [],
   "fear_greed": {
-    "value": 6,
+    "value": 8,
     "label": "Extreme Fear"
   },
   "notes": []
