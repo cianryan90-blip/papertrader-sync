@@ -34,7 +34,7 @@ PNUT (6.7x, -66%) and MOVR (4.6x, -38.5%) didn't qualify because their 7-day cha
 - FRAX: none found. Tracked rounds finished in Nov 2023, but 60% of supply is "untracked".
 
 ## Catalyst cards: none
-- Binance listings: nothing new is announced for the rest of December. The last listings were Monad (Dec 2), bStocks (Dec 9) and the USD1 pairs for DOGE, SUI and XRP (Dec 16) (search results: coinranking.com, coingabbar.com, bitcoinworld.co.in).
+- Binance listings: nothing new is announced for the rest of December. The last listings were Monad (Dec 2), bStocks (Dec 9) and the new stablecoin-quoted spot pairs for DOGE, SUI and XRP (Dec 16) (search results: coinranking.com, coingabbar.com, bitcoinworld.co.in).
 - Market is in extreme fear, and I found no dated, under-priced mechanism that clears 3:1, so zero is the honest answer.
 
 ## Sources opened
