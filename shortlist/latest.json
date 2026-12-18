@@ -1,56 +1,20 @@
 {
-  "run_at": "2026-12-17T15:45:42.180538+00:00",
+  "run_at": "2026-12-18T09:51:32.150773+00:00",
   "new_listings": [],
   "halted": [],
   "surges": [
     {
-      "symbol": "NOTUSDT",
-      "volume_vs_30d": 77.5,
-      "price_7d_pct": 38.0,
-      "volume_24h_usdt": 21507044
-    },
-    {
-      "symbol": "EGLDUSDT",
-      "volume_vs_30d": 21.7,
-      "price_7d_pct": 23.4,
-      "volume_24h_usdt": 6662292
-    },
-    {
-      "symbol": "FRAXUSDT",
-      "volume_vs_30d": 8.5,
-      "price_7d_pct": 113.0,
-      "volume_24h_usdt": 6828810
-    },
-    {
-      "symbol": "PNUTUSDT",
-      "volume_vs_30d": 6.7,
-      "price_7d_pct": -66.0,
-      "volume_24h_usdt": 6210593
-    },
-    {
-      "symbol": "FLOKIUSDT",
-      "volume_vs_30d": 5.8,
-      "price_7d_pct": 5.5,
-      "volume_24h_usdt": 4329701
-    },
-    {
-      "symbol": "MOVRUSDT",
-      "volume_vs_30d": 4.6,
-      "price_7d_pct": -38.5,
-      "volume_24h_usdt": 4512385
-    },
-    {
-      "symbol": "FFUSDT",
-      "volume_vs_30d": 3.1,
-      "price_7d_pct": 2.3,
-      "volume_24h_usdt": 10813125
+      "symbol": "WLDUSDT",
+      "volume_vs_30d": 3.0,
+      "price_7d_pct": 9.8,
+      "volume_24h_usdt": 35285526
     }
   ],
   "unlocks": [],
   "redflags": [],
-  "fear_greed": {
-    "value": 8,
-    "label": "Extreme Fear"
-  },
-  "notes": []
+  "fear_greed": null,
+  "notes": [
+    "exchange list unavailable: market data: [Errno 54] Connection reset by peer",
+    "Fear & Greed unavailable: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  ]
 }
