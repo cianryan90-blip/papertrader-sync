@@ -1,20 +1,56 @@
 {
-  "run_at": "2026-12-18T09:51:32.150773+00:00",
+  "run_at": "2026-12-19T18:45:29.116326+00:00",
   "new_listings": [],
   "halted": [],
   "surges": [
     {
-      "symbol": "WLDUSDT",
-      "volume_vs_30d": 3.0,
-      "price_7d_pct": 9.8,
-      "volume_24h_usdt": 35285526
+      "symbol": "GALAUSDT",
+      "volume_vs_30d": 8.1,
+      "price_7d_pct": -11.4,
+      "volume_24h_usdt": 7766122
+    },
+    {
+      "symbol": "PNUTUSDT",
+      "volume_vs_30d": 6.7,
+      "price_7d_pct": -66.0,
+      "volume_24h_usdt": 6210593
+    },
+    {
+      "symbol": "MMTUSDT",
+      "volume_vs_30d": 6.1,
+      "price_7d_pct": 62.8,
+      "volume_24h_usdt": 60878708
+    },
+    {
+      "symbol": "VIRTUALUSDT",
+      "volume_vs_30d": 5.3,
+      "price_7d_pct": 22.3,
+      "volume_24h_usdt": 8576237
+    },
+    {
+      "symbol": "LISTAUSDT",
+      "volume_vs_30d": 4.8,
+      "price_7d_pct": 25.9,
+      "volume_24h_usdt": 10603664
+    },
+    {
+      "symbol": "WOOUSDT",
+      "volume_vs_30d": 4.4,
+      "price_7d_pct": -16.8,
+      "volume_24h_usdt": 5053934
+    },
+    {
+      "symbol": "FRAXUSDT",
+      "volume_vs_30d": 3.1,
+      "price_7d_pct": 73.1,
+      "volume_24h_usdt": 3649934
     }
   ],
   "unlocks": [],
   "redflags": [],
-  "fear_greed": null,
-  "notes": [
-    "exchange list unavailable: market data: [Errno 54] Connection reset by peer",
-    "Fear & Greed unavailable: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
-  ]
+  "fear_greed": {
+    "value": 12,
+    "label": "Extreme Fear"
+  },
+  "notes": []
 }
