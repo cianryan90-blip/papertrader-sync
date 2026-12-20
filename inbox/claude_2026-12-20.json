@@ -1,0 +1,75 @@
+{
+  "cards": [
+    {
+      "area": "momentum",
+      "symbol": "MMTUSDT",
+      "mechanism": "Rule-based momentum after a volume surge.",
+      "catalyst": "momentum: volume 6.1x its 30-day average, 62.8% over 7 days",
+      "catalyst_date": "2026-12-19",
+      "entry": {
+        "type": "market"
+      },
+      "invalidation_price": 0.145,
+      "target_price": 0.193,
+      "time_limit_days": 5,
+      "sources": [
+        "https://api.coingecko.com/api/v3/coins/momentum-3/tickers?exchange_ids=binance",
+        "https://api.coingecko.com/api/v3/simple/price?ids=momentum-3&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
+        "https://www.binance.com/en/support/announcement/list/161"
+      ],
+      "author": "claude",
+      "confidence": 0.35,
+      "notes": "price used: 0.161 USDT, Binance MMTUSDT last trade as relayed by https://api.coingecko.com/api/v3/coins/momentum-3/tickers?exchange_ids=binance (last_traded_at 2026-12-20 05:36:58 UTC, checked 05:39 UTC; ticker not stale). CoinGecko simple price cross-check: https://api.coingecko.com/api/v3/simple/price?ids=momentum-3&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true\nunlock: none found\nCould not open a tracker page that confirms the next MMT unlock (tokenomist.ai and cryptorank.io returned 403; dropstab has no MMT page). Search snippets hinted at about 12.3M MMT (~1.2%) on 2027-01-04, unconfirmed. No delisting notice for this coin at https://www.binance.com/en/support/announcement/list/161.",
+      "price": 0.161,
+      "shortlist_run_at": "2026-12-19T18:45:29.116326+00:00"
+    },
+    {
+      "area": "momentum",
+      "symbol": "VIRTUALUSDT",
+      "mechanism": "Rule-based momentum after a volume surge.",
+      "catalyst": "momentum: volume 5.3x its 30-day average, 22.3% over 7 days",
+      "catalyst_date": "2026-12-19",
+      "entry": {
+        "type": "market"
+      },
+      "invalidation_price": 0.287,
+      "target_price": 0.3827,
+      "time_limit_days": 5,
+      "sources": [
+        "https://api.coingecko.com/api/v3/coins/virtual-protocol/tickers?exchange_ids=binance",
+        "https://api.coingecko.com/api/v3/simple/price?ids=virtual-protocol&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
+        "https://www.binance.com/en/support/announcement/list/161",
+        "https://dropstab.com/coins/virtual-protocol/vesting"
+      ],
+      "author": "claude",
+      "confidence": 0.35,
+      "notes": "price used: 0.3189 USDT, Binance VIRTUALUSDT last trade as relayed by https://api.coingecko.com/api/v3/coins/virtual-protocol/tickers?exchange_ids=binance (last_traded_at 2026-12-20 05:36:58 UTC, checked 05:39 UTC; ticker not stale). CoinGecko simple price cross-check: https://api.coingecko.com/api/v3/simple/price?ids=virtual-protocol&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true\nunlock: none found\ndropstab: 0 VIRTUAL locked, no future unlock tracked (35% of supply untracked). No delisting notice for this coin at https://www.binance.com/en/support/announcement/list/161.",
+      "price": 0.3189,
+      "shortlist_run_at": "2026-12-19T18:45:29.116326+00:00"
+    },
+    {
+      "area": "momentum",
+      "symbol": "LISTAUSDT",
+      "mechanism": "Rule-based momentum after a volume surge.",
+      "catalyst": "momentum: volume 4.8x its 30-day average, 25.9% over 7 days",
+      "catalyst_date": "2026-12-19",
+      "entry": {
+        "type": "market"
+      },
+      "invalidation_price": 0.086,
+      "target_price": 0.1146,
+      "time_limit_days": 5,
+      "sources": [
+        "https://api.coingecko.com/api/v3/coins/lista/tickers?exchange_ids=binance",
+        "https://api.coingecko.com/api/v3/simple/price?ids=lista&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
+        "https://www.binance.com/en/support/announcement/list/161",
+        "https://dropstab.com/coins/lista-dao/vesting"
+      ],
+      "author": "claude",
+      "confidence": 0.35,
+      "notes": "price used: 0.0955 USDT, Binance LISTAUSDT last trade as relayed by https://api.coingecko.com/api/v3/coins/lista/tickers?exchange_ids=binance (last_traded_at 2026-12-20 05:36:58 UTC, checked 05:39 UTC; ticker not stale). CoinGecko simple price cross-check: https://api.coingecko.com/api/v3/simple/price?ids=lista&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true\nunlock: 2026-12-20, 1.07% of supply\ndropstab shows an unlock of 10.67M LISTA (1.07% of total supply) with its countdown at zero, i.e. today; search results also date it 2026-12-20. No delisting notice for this coin at https://www.binance.com/en/support/announcement/list/161.",
+      "price": 0.0955,
+      "shortlist_run_at": "2026-12-19T18:45:29.116326+00:00"
+    }
+  ]
+}
