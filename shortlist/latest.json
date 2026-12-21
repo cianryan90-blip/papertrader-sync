@@ -1,13 +1,31 @@
 {
-  "run_at": "2026-12-19T18:45:29.116326+00:00",
+  "run_at": "2026-12-21T09:40:34.622015+00:00",
   "new_listings": [],
   "halted": [],
   "surges": [
     {
-      "symbol": "GALAUSDT",
-      "volume_vs_30d": 8.1,
-      "price_7d_pct": -11.4,
-      "volume_24h_usdt": 7766122
+      "symbol": "LUNAUSDT",
+      "volume_vs_30d": 12.7,
+      "price_7d_pct": 8.2,
+      "volume_24h_usdt": 5564791
+    },
+    {
+      "symbol": "RESOLVUSDT",
+      "volume_vs_30d": 10.2,
+      "price_7d_pct": 5.5,
+      "volume_24h_usdt": 12147730
+    },
+    {
+      "symbol": "PHAUSDT",
+      "volume_vs_30d": 8.6,
+      "price_7d_pct": 12.8,
+      "volume_24h_usdt": 5245809
+    },
+    {
+      "symbol": "FRAXUSDT",
+      "volume_vs_30d": 7.8,
+      "price_7d_pct": 153.7,
+      "volume_24h_usdt": 11067572
     },
     {
       "symbol": "PNUTUSDT",
@@ -16,40 +34,28 @@
       "volume_24h_usdt": 6210593
     },
     {
-      "symbol": "MMTUSDT",
-      "volume_vs_30d": 6.1,
-      "price_7d_pct": 62.8,
-      "volume_24h_usdt": 60878708
+      "symbol": "DODOUSDT",
+      "volume_vs_30d": 5.8,
+      "price_7d_pct": 13.3,
+      "volume_24h_usdt": 12375861
     },
     {
-      "symbol": "VIRTUALUSDT",
-      "volume_vs_30d": 5.3,
-      "price_7d_pct": 22.3,
-      "volume_24h_usdt": 8576237
+      "symbol": "ONDOUSDT",
+      "volume_vs_30d": 4.5,
+      "price_7d_pct": -10.9,
+      "volume_24h_usdt": 26680242
     },
     {
-      "symbol": "LISTAUSDT",
-      "volume_vs_30d": 4.8,
-      "price_7d_pct": 25.9,
-      "volume_24h_usdt": 10603664
-    },
-    {
-      "symbol": "WOOUSDT",
-      "volume_vs_30d": 4.4,
-      "price_7d_pct": -16.8,
-      "volume_24h_usdt": 5053934
-    },
-    {
-      "symbol": "FRAXUSDT",
+      "symbol": "ZKUSDT",
       "volume_vs_30d": 3.1,
-      "price_7d_pct": 73.1,
-      "volume_24h_usdt": 3649934
+      "price_7d_pct": 16.3,
+      "volume_24h_usdt": 4880200
     }
   ],
   "unlocks": [],
   "redflags": [],
   "fear_greed": {
-    "value": 12,
+    "value": 14,
     "label": "Extreme Fear"
   },
   "notes": []
