@@ -1,0 +1,75 @@
+{
+  "cards": [
+    {
+      "area": "momentum",
+      "symbol": "LUNAUSDT",
+      "mechanism": "Rule-based momentum after a volume surge.",
+      "catalyst": "momentum: volume 12.7x its 30-day average, 8.2% over 7 days",
+      "catalyst_date": "2026-12-21",
+      "entry": {
+        "type": "market"
+      },
+      "invalidation_price": 0.02417,
+      "target_price": 0.03223,
+      "time_limit_days": 5,
+      "sources": [
+        "https://api.coingecko.com/api/v3/coins/terra-luna-2/tickers?exchange_ids=binance",
+        "https://api.coingecko.com/api/v3/simple/price?ids=terra-luna-2,resolv,pha&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
+        "https://www.binance.com/en/support/announcement/list/161",
+        "https://dropstab.com/coins/terra2/vesting"
+      ],
+      "author": "claude",
+      "confidence": 0.35,
+      "notes": "price used: 0.02686 USDT, Binance LUNAUSDT last trade as relayed by https://api.coingecko.com/api/v3/coins/terra-luna-2/tickers?exchange_ids=binance (last_traded_at 2026-12-22 05:36:48 UTC, checked 05:38 UTC; ticker not stale). CoinGecko simple price cross-check: 0.02682518 USD, -6.0% over 24h (https://api.coingecko.com/api/v3/simple/price?ids=terra-luna-2,resolv,pha&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true)\nunlock: none found\ndropstab lists LUNA vesting as 100% unlocked, last round June 2025. No delisting notice naming this coin on the first page of https://www.binance.com/en/support/announcement/list/161.",
+      "price": 0.02686,
+      "shortlist_run_at": "2026-12-21T09:40:34.622015+00:00"
+    },
+    {
+      "area": "momentum",
+      "symbol": "RESOLVUSDT",
+      "mechanism": "Rule-based momentum after a volume surge.",
+      "catalyst": "momentum: volume 10.2x its 30-day average, 5.5% over 7 days",
+      "catalyst_date": "2026-12-21",
+      "entry": {
+        "type": "market"
+      },
+      "invalidation_price": 0.00799,
+      "target_price": 0.01066,
+      "time_limit_days": 5,
+      "sources": [
+        "https://api.coingecko.com/api/v3/coins/resolv/tickers?exchange_ids=binance",
+        "https://api.coingecko.com/api/v3/simple/price?ids=terra-luna-2,resolv,pha&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
+        "https://www.binance.com/en/support/announcement/list/161",
+        "https://dropstab.com/coins/resolv-labs/vesting"
+      ],
+      "author": "claude",
+      "confidence": 0.35,
+      "notes": "price used: 0.00888 USDT, Binance RESOLVUSDT last trade as relayed by https://api.coingecko.com/api/v3/coins/resolv/tickers?exchange_ids=binance (last_traded_at 2026-12-22 05:36:48 UTC, checked 05:38 UTC; ticker not stale). CoinGecko simple price cross-check: 0.00886002 USD, -16.6% over 24h (https://api.coingecko.com/api/v3/simple/price?ids=terra-luna-2,resolv,pha&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true)\nunlock: 2026-12-27, 2.67% of supply\ndropstab shows 26.66M RESOLV, 2.67% of total supply, with rows marked \"Unlock in 5 days\"; the date is worked out from that (its main countdown reads zero). Search results say Binance put RESOLV on its Monitoring Tag list in April 2026; no delisting announced. No delisting notice naming this coin on the first page of https://www.binance.com/en/support/announcement/list/161.",
+      "price": 0.00888,
+      "shortlist_run_at": "2026-12-21T09:40:34.622015+00:00"
+    },
+    {
+      "area": "momentum",
+      "symbol": "PHAUSDT",
+      "mechanism": "Rule-based momentum after a volume surge.",
+      "catalyst": "momentum: volume 8.6x its 30-day average, 12.8% over 7 days",
+      "catalyst_date": "2026-12-21",
+      "entry": {
+        "type": "market"
+      },
+      "invalidation_price": 0.0239,
+      "target_price": 0.0319,
+      "time_limit_days": 5,
+      "sources": [
+        "https://api.coingecko.com/api/v3/coins/pha/tickers?exchange_ids=binance",
+        "https://api.coingecko.com/api/v3/simple/price?ids=terra-luna-2,resolv,pha&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
+        "https://www.binance.com/en/support/announcement/list/161"
+      ],
+      "author": "claude",
+      "confidence": 0.35,
+      "notes": "price used: 0.0266 USDT, Binance PHAUSDT last trade as relayed by https://api.coingecko.com/api/v3/coins/pha/tickers?exchange_ids=binance (last_traded_at 2026-12-22 05:36:48 UTC, checked 05:38 UTC; ticker not stale). CoinGecko simple price cross-check: 0.02666182 USD, +2.1% over 24h (https://api.coingecko.com/api/v3/simple/price?ids=terra-luna-2,resolv,pha&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true)\nunlock: none found\nNo tracker page could be opened for PHA (dropstab 404, defillama 403), so an unlock cannot be ruled out. No delisting notice naming this coin on the first page of https://www.binance.com/en/support/announcement/list/161.",
+      "price": 0.0266,
+      "shortlist_run_at": "2026-12-21T09:40:34.622015+00:00"
+    }
+  ]
+}
