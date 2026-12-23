@@ -1,0 +1,76 @@
+{
+  "cards": [
+    {
+      "area": "momentum",
+      "symbol": "HOMEUSDT",
+      "mechanism": "Rule-based momentum after a volume surge.",
+      "catalyst": "momentum: volume 23.2x its 30-day average, 106.5% over 7 days",
+      "catalyst_date": "2026-12-22",
+      "entry": {
+        "type": "market"
+      },
+      "invalidation_price": 0.00647,
+      "target_price": 0.00863,
+      "time_limit_days": 5,
+      "sources": [
+        "https://api.coingecko.com/api/v3/coins/home/tickers?exchange_ids=binance",
+        "https://api.coingecko.com/api/v3/simple/price?ids=home,bubblemaps,gitcoin&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
+        "https://www.binance.com/en/support/announcement/list/161",
+        "https://dropstab.com/coins/home/vesting"
+      ],
+      "author": "claude",
+      "confidence": 0.35,
+      "notes": "price used: 0.00719 USDT, Binance HOMEUSDT last trade as relayed by https://api.coingecko.com/api/v3/coins/home/tickers?exchange_ids=binance (last_traded_at 2026-12-23T05:36:02+00:00, checked 05:39 UTC; ticker not stale). CoinGecko simple price cross-check: 0.00721429 USD, +10.8% over 24h (https://api.coingecko.com/api/v3/simple/price?ids=home,bubblemaps,gitcoin&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true)\nunlock: 2027-01-10, 1.95% of supply\ndropstab shows 194.88M HOME (1.95% of total supply), rows marked \"Unlock in 18 days\"; the date is worked out from that. No delisting notice naming this coin on the first page of https://www.binance.com/en/support/announcement/list/161.",
+      "price": 0.00719,
+      "shortlist_run_at": "2026-12-22T12:34:33.214679+00:00"
+    },
+    {
+      "area": "momentum",
+      "symbol": "BMTUSDT",
+      "mechanism": "Rule-based momentum after a volume surge.",
+      "catalyst": "momentum: volume 13.0x its 30-day average, 37.8% over 7 days",
+      "catalyst_date": "2026-12-22",
+      "entry": {
+        "type": "market"
+      },
+      "invalidation_price": 0.01312,
+      "target_price": 0.0175,
+      "time_limit_days": 5,
+      "sources": [
+        "https://api.coingecko.com/api/v3/coins/bubblemaps/tickers?exchange_ids=binance",
+        "https://api.coingecko.com/api/v3/simple/price?ids=home,bubblemaps,gitcoin&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
+        "https://www.binance.com/en/support/announcement/list/161",
+        "https://dropstab.com/coins/bubblemaps/vesting"
+      ],
+      "author": "claude",
+      "confidence": 0.35,
+      "notes": "price used: 0.01458 USDT, Binance BMTUSDT last trade as relayed by https://api.coingecko.com/api/v3/coins/bubblemaps/tickers?exchange_ids=binance (last_traded_at 2026-12-23T05:36:51+00:00, checked 05:39 UTC; ticker not stale). CoinGecko simple price cross-check: 0.01460032 USD, -11.0% over 24h (https://api.coingecko.com/api/v3/simple/price?ids=home,bubblemaps,gitcoin&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true)\nunlock: 2026-12-24, 0.03% of supply\ndropstab shows 321,510 BMT (0.03% of total supply) marked \"Unlock Tomorrow\"; the date is worked out from that. Search results (not opened) disagree: some show about 19M BMT released monthly around the 11th. No delisting notice naming this coin on the first page of https://www.binance.com/en/support/announcement/list/161.",
+      "price": 0.01458,
+      "shortlist_run_at": "2026-12-22T12:34:33.214679+00:00"
+    },
+    {
+      "area": "momentum",
+      "symbol": "GTCUSDT",
+      "mechanism": "Rule-based momentum after a volume surge.",
+      "catalyst": "momentum: volume 8.8x its 30-day average, 21.8% over 7 days",
+      "catalyst_date": "2026-12-22",
+      "entry": {
+        "type": "market"
+      },
+      "invalidation_price": 0.08826,
+      "target_price": 0.11768,
+      "time_limit_days": 5,
+      "sources": [
+        "https://api.coingecko.com/api/v3/coins/gitcoin/tickers?exchange_ids=binance",
+        "https://api.coingecko.com/api/v3/simple/price?ids=home,bubblemaps,gitcoin&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
+        "https://www.binance.com/en/support/announcement/list/161",
+        "https://dropstab.com/coins/gitcoin/vesting"
+      ],
+      "author": "claude",
+      "confidence": 0.35,
+      "notes": "price used: 0.09807 USDT, Binance GTCUSDT last trade as relayed by https://api.coingecko.com/api/v3/coins/gitcoin/tickers?exchange_ids=binance (last_traded_at 2026-12-23T05:36:51+00:00, checked 05:39 UTC; ticker not stale). CoinGecko simple price cross-check: 0.098194 USD, -12.4% over 24h (https://api.coingecko.com/api/v3/simple/price?ids=home,bubblemaps,gitcoin&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true)\nunlock: none found\ndropstab shows 0 GTC still locked but calls 35M GTC \"untracked\", so its data may be incomplete. No delisting notice naming this coin on the first page of https://www.binance.com/en/support/announcement/list/161.",
+      "price": 0.09807,
+      "shortlist_run_at": "2026-12-22T12:34:33.214679+00:00"
+    }
+  ]
+}
