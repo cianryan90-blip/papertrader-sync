@@ -1,0 +1,79 @@
+{
+  "cards": [
+    {
+      "area": "momentum",
+      "symbol": "DIAUSDT",
+      "mechanism": "Rule-based momentum after a volume surge.",
+      "catalyst": "momentum: volume 120.6x its 30-day average, 94.2% over 7 days",
+      "catalyst_date": "2026-12-23",
+      "entry": {
+        "type": "market"
+      },
+      "invalidation_price": 0.1913,
+      "target_price": 0.255,
+      "time_limit_days": 5,
+      "sources": [
+        "https://api.coingecko.com/api/v3/coins/dia-data/tickers?exchange_ids=binance",
+        "https://api.coingecko.com/api/v3/simple/price?ids=dia-data,towns,home&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
+        "https://www.binance.com/en/support/announcement/list/161",
+        "https://crypto.news/dia-price-surges-194-upbit-listing/",
+        "https://coinmarketcap.com/cmc-ai/dia/latest-updates/",
+        "https://dropstab.com/coins/dia-data/vesting"
+      ],
+      "author": "claude",
+      "confidence": 0.35,
+      "notes": "price used: 0.2125 USDT, Binance DIAUSDT last trade as relayed by https://api.coingecko.com/api/v3/coins/dia-data/tickers?exchange_ids=binance (last_traded_at 2026-12-24T05:36:38+00:00, checked 05:38 UTC; ticker not stale). CoinGecko simple price cross-check: 0.213441 USD, +110.7% over 24h (https://api.coingecko.com/api/v3/simple/price?ids=dia-data,towns,home&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true)\nunlock: 2027-01-07, 5.42% of supply\nCoinMarketCap's DIA page describes this as a treasury release of 9.15M DIA, to be deployed gradually with 30% kept in reserve, so not all of it will be sold that day. The percentage is worked out from dropstab's total supply of 168.82M (4.58% of the 200M maximum). The volume surge followed Upbit's Dec 23 listing of DIA. No delisting notice naming this coin on the first page of https://www.binance.com/en/support/announcement/list/161.",
+      "price": 0.2125,
+      "shortlist_run_at": "2026-12-23T16:05:00.364936+00:00"
+    },
+    {
+      "area": "momentum",
+      "symbol": "TOWNSUSDT",
+      "mechanism": "Rule-based momentum after a volume surge.",
+      "catalyst": "momentum: volume 21.5x its 30-day average, 12.3% over 7 days",
+      "catalyst_date": "2026-12-23",
+      "entry": {
+        "type": "market"
+      },
+      "invalidation_price": 0.000591,
+      "target_price": 0.000788,
+      "time_limit_days": 5,
+      "sources": [
+        "https://api.coingecko.com/api/v3/coins/towns/tickers?exchange_ids=binance",
+        "https://api.coingecko.com/api/v3/simple/price?ids=dia-data,towns,home&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
+        "https://www.binance.com/en/support/announcement/list/161",
+        "https://coinmarketcap.com/cmc-ai/towns/latest-updates/",
+        "https://dropstab.com/coins/towns/vesting"
+      ],
+      "author": "claude",
+      "confidence": 0.35,
+      "notes": "price used: 0.000657 USDT, Binance TOWNSUSDT last trade as relayed by https://api.coingecko.com/api/v3/coins/towns/tickers?exchange_ids=binance (last_traded_at 2026-12-24T05:35:54+00:00, checked 05:38 UTC; ticker not stale). CoinGecko simple price cross-check: 0.00065553 USD, -14.3% over 24h (https://api.coingecko.com/api/v3/simple/price?ids=dia-data,towns,home&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true)\nunlock: none found\nNo tracker I could open showed a schedule. This does NOT mean there is no unlock: search results (not opened) describe monthly team, investor and public-round vesting, so a release within 30 days is likely, but I couldn't confirm a date or size. No delisting notice naming this coin on the first page of https://www.binance.com/en/support/announcement/list/161.",
+      "price": 0.000657,
+      "shortlist_run_at": "2026-12-23T16:05:00.364936+00:00"
+    },
+    {
+      "area": "momentum",
+      "symbol": "HOMEUSDT",
+      "mechanism": "Rule-based momentum after a volume surge.",
+      "catalyst": "momentum: volume 7.0x its 30-day average, 183.4% over 7 days",
+      "catalyst_date": "2026-12-23",
+      "entry": {
+        "type": "market"
+      },
+      "invalidation_price": 0.00712,
+      "target_price": 0.00949,
+      "time_limit_days": 5,
+      "sources": [
+        "https://api.coingecko.com/api/v3/coins/home/tickers?exchange_ids=binance",
+        "https://api.coingecko.com/api/v3/simple/price?ids=dia-data,towns,home&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
+        "https://www.binance.com/en/support/announcement/list/161",
+        "https://dropstab.com/coins/home/vesting"
+      ],
+      "author": "claude",
+      "confidence": 0.35,
+      "notes": "price used: 0.00791 USDT, Binance HOMEUSDT last trade as relayed by https://api.coingecko.com/api/v3/coins/home/tickers?exchange_ids=binance (last_traded_at 2026-12-24T05:36:38+00:00, checked 05:38 UTC; ticker not stale). CoinGecko simple price cross-check: 0.0078924 USD, +9.5% over 24h (https://api.coingecko.com/api/v3/simple/price?ids=dia-data,towns,home&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true)\nunlock: 2027-01-10, 1.95% of supply\ndropstab shows 194.88M HOME (1.95% of total supply), \"Unlock in 17 days\" in the breakdown (its summary says 0 days); the date is worked out from the 17 days and matches yesterday's reading. No delisting notice naming this coin on the first page of https://www.binance.com/en/support/announcement/list/161.",
+      "price": 0.00791,
+      "shortlist_run_at": "2026-12-23T16:05:00.364936+00:00"
+    }
+  ]
+}
