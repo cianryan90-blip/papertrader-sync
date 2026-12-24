@@ -1,35 +1,31 @@
 {
-  "run_at": "2026-12-23T16:05:00.364936+00:00",
-  "new_listings": [
-    "KUAISHOUBUSDT",
-    "MEITUANBUSDT",
-    "NVDLBUSDT"
-  ],
+  "run_at": "2026-12-24T12:26:56.833651+00:00",
+  "new_listings": [],
   "halted": [],
   "surges": [
     {
       "symbol": "DIAUSDT",
-      "volume_vs_30d": 120.6,
-      "price_7d_pct": 94.2,
-      "volume_24h_usdt": 17123109
+      "volume_vs_30d": 16.5,
+      "price_7d_pct": 73.1,
+      "volume_24h_usdt": 11468462
     },
     {
-      "symbol": "TOWNSUSDT",
-      "volume_vs_30d": 21.5,
-      "price_7d_pct": 12.3,
-      "volume_24h_usdt": 11183652
+      "symbol": "RVNUSDT",
+      "volume_vs_30d": 12.2,
+      "price_7d_pct": 2.8,
+      "volume_24h_usdt": 6583575
     },
     {
-      "symbol": "USDSUSDT",
-      "volume_vs_30d": 19.2,
-      "price_7d_pct": -0.0,
-      "volume_24h_usdt": 5600532
+      "symbol": "ZILUSDT",
+      "volume_vs_30d": 10.1,
+      "price_7d_pct": 46.4,
+      "volume_24h_usdt": 6750086
     },
     {
-      "symbol": "HOMEUSDT",
-      "volume_vs_30d": 7.0,
-      "price_7d_pct": 183.4,
-      "volume_24h_usdt": 24376929
+      "symbol": "TLMUSDT",
+      "volume_vs_30d": 7.3,
+      "price_7d_pct": 4.5,
+      "volume_24h_usdt": 4128642
     },
     {
       "symbol": "PNUTUSDT",
@@ -38,22 +34,28 @@
       "volume_24h_usdt": 6210593
     },
     {
-      "symbol": "MIRAUSDT",
-      "volume_vs_30d": 3.9,
-      "price_7d_pct": 0.2,
-      "volume_24h_usdt": 6973163
+      "symbol": "BMTUSDT",
+      "volume_vs_30d": 5.6,
+      "price_7d_pct": 23.2,
+      "volume_24h_usdt": 7520302
     },
     {
-      "symbol": "UUSDT",
-      "volume_vs_30d": 3.1,
-      "price_7d_pct": -0.0,
-      "volume_24h_usdt": 119636000
+      "symbol": "HOMEUSDT",
+      "volume_vs_30d": 4.3,
+      "price_7d_pct": 167.1,
+      "volume_24h_usdt": 17619684
+    },
+    {
+      "symbol": "NOTUSDT",
+      "volume_vs_30d": 3.2,
+      "price_7d_pct": -5.6,
+      "volume_24h_usdt": 3626197
     }
   ],
   "unlocks": [],
   "redflags": [],
   "fear_greed": {
-    "value": 10,
+    "value": 13,
     "label": "Extreme Fear"
   },
   "notes": []
