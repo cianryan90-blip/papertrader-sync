@@ -1,0 +1,79 @@
+{
+  "cards": [
+    {
+      "area": "momentum",
+      "symbol": "ARPAUSDT",
+      "mechanism": "Rule-based momentum after a volume surge.",
+      "catalyst": "momentum: volume 16.3x its 30-day average, 5.0% over 7 days",
+      "catalyst_date": "2026-12-25",
+      "entry": {
+        "type": "market"
+      },
+      "invalidation_price": 0.00644,
+      "target_price": 0.00858,
+      "time_limit_days": 5,
+      "sources": [
+        "https://api.coingecko.com/api/v3/coins/arpa/tickers?exchange_ids=binance",
+        "https://api.coingecko.com/api/v3/simple/price?ids=arpa,zilliqa,dia-data&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
+        "https://www.binance.com/en/support/announcement/list/161",
+        "https://dropstab.com/coins/arpa-chain/vesting",
+        "https://coinmarketcap.com/cmc-ai/arpa-chain/latest-updates/"
+      ],
+      "author": "claude",
+      "confidence": 0.35,
+      "notes": "price used: 0.00715 USDT, Binance ARPAUSDT last trade as relayed by https://api.coingecko.com/api/v3/coins/arpa/tickers?exchange_ids=binance (last_traded_at 2026-12-25T05:35:39+00:00, checked about 05:39 UTC; ticker not stale). CoinGecko simple price cross-check: 0.00712645 USD, +4.1% over 24h (https://api.coingecko.com/api/v3/simple/price?ids=arpa,zilliqa,dia-data&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true)\nunlock: none found\ndropstab lists vesting as 100% complete since 2024-12-26. No delisting notice naming this coin on the first page of https://www.binance.com/en/support/announcement/list/161.",
+      "price": 0.00715,
+      "shortlist_run_at": "2026-12-25T00:28:21.481429+00:00"
+    },
+    {
+      "area": "momentum",
+      "symbol": "ZILUSDT",
+      "mechanism": "Rule-based momentum after a volume surge.",
+      "catalyst": "momentum: volume 11.4x its 30-day average, 20.6% over 7 days",
+      "catalyst_date": "2026-12-25",
+      "entry": {
+        "type": "market"
+      },
+      "invalidation_price": 0.000966,
+      "target_price": 0.001288,
+      "time_limit_days": 5,
+      "sources": [
+        "https://api.coingecko.com/api/v3/coins/zilliqa/tickers?exchange_ids=binance",
+        "https://api.coingecko.com/api/v3/simple/price?ids=arpa,zilliqa,dia-data&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
+        "https://www.binance.com/en/support/announcement/list/161",
+        "https://dropstab.com/coins/zilliqa/vesting",
+        "https://coinmarketcap.com/cmc-ai/zilliqa/latest-updates/"
+      ],
+      "author": "claude",
+      "confidence": 0.35,
+      "notes": "price used: 0.001073 USDT, Binance ZILUSDT last trade as relayed by https://api.coingecko.com/api/v3/coins/zilliqa/tickers?exchange_ids=binance (last_traded_at 2026-12-25T05:35:02+00:00, checked about 05:39 UTC; ticker not stale). CoinGecko simple price cross-check: 0.00106923 USD, -2.2% over 24h (https://api.coingecko.com/api/v3/simple/price?ids=arpa,zilliqa,dia-data&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true)\nunlock: none found\ndropstab lists tracked rounds as fully unlocked since 2020-10-26, but marks 40% of supply as untracked. Zilliqa froze its own chain on Dec 18 and is moving ZIL to Ethereum; claims are expected to open around 2027-01-04, after this bet ends. No delisting notice naming this coin on the first page of https://www.binance.com/en/support/announcement/list/161.",
+      "price": 0.001073,
+      "shortlist_run_at": "2026-12-25T00:28:21.481429+00:00"
+    },
+    {
+      "area": "momentum",
+      "symbol": "DIAUSDT",
+      "mechanism": "Rule-based momentum after a volume surge.",
+      "catalyst": "momentum: volume 8.3x its 30-day average, 59.0% over 7 days",
+      "catalyst_date": "2026-12-25",
+      "entry": {
+        "type": "market"
+      },
+      "invalidation_price": 0.1498,
+      "target_price": 0.1997,
+      "time_limit_days": 5,
+      "sources": [
+        "https://api.coingecko.com/api/v3/coins/dia-data/tickers?exchange_ids=binance",
+        "https://api.coingecko.com/api/v3/simple/price?ids=arpa,zilliqa,dia-data&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
+        "https://www.binance.com/en/support/announcement/list/161",
+        "https://dropstab.com/coins/dia-data/vesting",
+        "https://coinmarketcap.com/cmc-ai/dia/latest-updates/"
+      ],
+      "author": "claude",
+      "confidence": 0.35,
+      "notes": "price used: 0.1664 USDT, Binance DIAUSDT last trade as relayed by https://api.coingecko.com/api/v3/coins/dia-data/tickers?exchange_ids=binance (last_traded_at 2026-12-25T05:37:03+00:00, checked about 05:39 UTC; ticker not stale). CoinGecko simple price cross-check: 0.166466 USD, -21.3% over 24h (https://api.coingecko.com/api/v3/simple/price?ids=arpa,zilliqa,dia-data&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true)\nunlock: 2027-01-07, 5.42% of supply\nCoinMarketCap describes this as a treasury release of 9.15M DIA for gradual use, with 30% held in reserve, so not all of it will be sold that day. The percentage is worked out from dropstab's total supply of 168.82M. Binance Futures cuts maximum DIA leverage from 25x to 10x on Dec 26, during this bet. No delisting notice naming this coin on the first page of https://www.binance.com/en/support/announcement/list/161.",
+      "price": 0.1664,
+      "shortlist_run_at": "2026-12-25T00:28:21.481429+00:00"
+    }
+  ]
+}
