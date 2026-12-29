@@ -1,0 +1,78 @@
+{
+  "cards": [
+    {
+      "area": "momentum",
+      "symbol": "BELUSDT",
+      "mechanism": "Rule-based momentum after a volume surge.",
+      "catalyst": "momentum: volume 13.1x its 30-day average, 9.3% over 7 days",
+      "catalyst_date": "2026-12-29",
+      "entry": {
+        "type": "market"
+      },
+      "invalidation_price": 0.0721,
+      "target_price": 0.0961,
+      "time_limit_days": 5,
+      "sources": [
+        "https://api.coingecko.com/api/v3/coins/bella-protocol/tickers?exchange_ids=binance",
+        "https://api.coingecko.com/api/v3/simple/price?ids=bella-protocol,holoworld,home&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
+        "https://www.binance.com/en/support/announcement/list/161",
+        "https://dropstab.com/coins/bella-protocol/vesting",
+        "https://coinmarketcap.com/cmc-ai/bella-protocol/latest-updates/"
+      ],
+      "author": "claude",
+      "confidence": 0.35,
+      "notes": "price used: 0.0801 USDT, Binance BELUSDT last trade as relayed by https://api.coingecko.com/api/v3/coins/bella-protocol/tickers?exchange_ids=binance (last_traded_at 2026-12-29T05:36:36+00:00, checked 05:38 UTC; ticker not stale). CoinGecko simple price cross-check: 0.080015 USD, -14.5% over 24h (https://api.coingecko.com/api/v3/simple/price?ids=bella-protocol,holoworld,home&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true)\nunlock: 2027-03-16, 0.28% of supply\nThe unlock date is worked out from dropstab's 'unlock in 77 days' (staking rewards); its page header shows 0 days instead, so the date is uncertain. No delisting notice naming this coin on the first page of https://www.binance.com/en/support/announcement/list/161.",
+      "price": 0.0801,
+      "shortlist_run_at": "2026-12-29T00:51:10.190738+00:00"
+    },
+    {
+      "area": "momentum",
+      "symbol": "HOLOUSDT",
+      "mechanism": "Rule-based momentum after a volume surge.",
+      "catalyst": "momentum: volume 13.1x its 30-day average, 16.7% over 7 days",
+      "catalyst_date": "2026-12-29",
+      "entry": {
+        "type": "market"
+      },
+      "invalidation_price": 0.0321,
+      "target_price": 0.0428,
+      "time_limit_days": 5,
+      "sources": [
+        "https://api.coingecko.com/api/v3/coins/holoworld/tickers?exchange_ids=binance",
+        "https://api.coingecko.com/api/v3/simple/price?ids=bella-protocol,holoworld,home&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
+        "https://www.binance.com/en/support/announcement/list/161",
+        "https://dropstab.com/coins/holoworld-ai/vesting"
+      ],
+      "author": "claude",
+      "confidence": 0.35,
+      "notes": "price used: 0.0357 USDT, Binance HOLOUSDT last trade as relayed by https://api.coingecko.com/api/v3/coins/holoworld/tickers?exchange_ids=binance (last_traded_at 2026-12-29T05:36:42+00:00, checked 05:38 UTC; ticker not stale). CoinGecko simple price cross-check: 0.03574878 USD, +2.3% over 24h (https://api.coingecko.com/api/v3/simple/price?ids=bella-protocol,holoworld,home&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true)\nunlock: 2027-01-11, 1.61% of supply\nThis is Holoworld AI, not the older Holo (HOT). The unlock date is worked out from dropstab's 'unlock in 13 days' (team and investors); its page header shows 0 days instead, so the date is uncertain. No delisting notice naming this coin on the first page of https://www.binance.com/en/support/announcement/list/161.",
+      "price": 0.0357,
+      "shortlist_run_at": "2026-12-29T00:51:10.190738+00:00"
+    },
+    {
+      "area": "momentum",
+      "symbol": "HOMEUSDT",
+      "mechanism": "Rule-based momentum after a volume surge.",
+      "catalyst": "momentum: volume 8.5x its 30-day average, 88.1% over 7 days",
+      "catalyst_date": "2026-12-29",
+      "entry": {
+        "type": "market"
+      },
+      "invalidation_price": 0.01202,
+      "target_price": 0.01602,
+      "time_limit_days": 5,
+      "sources": [
+        "https://api.coingecko.com/api/v3/coins/home/tickers?exchange_ids=binance",
+        "https://api.coingecko.com/api/v3/simple/price?ids=bella-protocol,holoworld,home&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
+        "https://www.binance.com/en/support/announcement/list/161",
+        "https://dropstab.com/coins/home/vesting",
+        "https://coinmarketcap.com/cmc-ai/defi-app/latest-updates/"
+      ],
+      "author": "claude",
+      "confidence": 0.35,
+      "notes": "price used: 0.01335 USDT, Binance HOMEUSDT last trade as relayed by https://api.coingecko.com/api/v3/coins/home/tickers?exchange_ids=binance (last_traded_at 2026-12-29T05:36:01+00:00, checked 05:38 UTC; ticker not stale). CoinGecko simple price cross-check: 0.01336533 USD, +39.4% over 24h (https://api.coingecko.com/api/v3/simple/price?ids=bella-protocol,holoworld,home&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true)\nunlock: 2027-01-10, 1.95% of supply\nThe unlock date is worked out from dropstab's 'unlock in 12 days'; its page header shows 0 days instead, so the date is uncertain. CoinMarketCap describes HOME's releases as linear vesting. No delisting notice naming this coin on the first page of https://www.binance.com/en/support/announcement/list/161.",
+      "price": 0.01335,
+      "shortlist_run_at": "2026-12-29T00:51:10.190738+00:00"
+    }
+  ]
+}
