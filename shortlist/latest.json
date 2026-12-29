@@ -1,25 +1,31 @@
 {
-  "run_at": "2026-12-25T00:28:21.481429+00:00",
+  "run_at": "2026-12-29T00:51:10.190738+00:00",
   "new_listings": [],
   "halted": [],
   "surges": [
     {
-      "symbol": "ARPAUSDT",
-      "volume_vs_30d": 16.3,
-      "price_7d_pct": 5.0,
-      "volume_24h_usdt": 4697513
+      "symbol": "BELUSDT",
+      "volume_vs_30d": 13.1,
+      "price_7d_pct": 9.3,
+      "volume_24h_usdt": 5581336
     },
     {
-      "symbol": "ZILUSDT",
-      "volume_vs_30d": 11.4,
-      "price_7d_pct": 20.6,
-      "volume_24h_usdt": 10964873
+      "symbol": "HOLOUSDT",
+      "volume_vs_30d": 13.1,
+      "price_7d_pct": 16.7,
+      "volume_24h_usdt": 3990675
     },
     {
-      "symbol": "DIAUSDT",
-      "volume_vs_30d": 8.3,
-      "price_7d_pct": 59.0,
-      "volume_24h_usdt": 7686976
+      "symbol": "HOMEUSDT",
+      "volume_vs_30d": 8.5,
+      "price_7d_pct": 88.1,
+      "volume_24h_usdt": 65390837
+    },
+    {
+      "symbol": "BANKUSDT",
+      "volume_vs_30d": 8.1,
+      "price_7d_pct": 32.1,
+      "volume_24h_usdt": 13484305
     },
     {
       "symbol": "PNUTUSDT",
@@ -28,34 +34,22 @@
       "volume_24h_usdt": 6210593
     },
     {
-      "symbol": "BMTUSDT",
-      "volume_vs_30d": 5.8,
-      "price_7d_pct": 16.5,
-      "volume_24h_usdt": 9123457
+      "symbol": "FRAXUSDT",
+      "volume_vs_30d": 4.3,
+      "price_7d_pct": 24.7,
+      "volume_24h_usdt": 11129763
     },
     {
-      "symbol": "BABYUSDT",
-      "volume_vs_30d": 5.3,
-      "price_7d_pct": 6.5,
-      "volume_24h_usdt": 6498161
-    },
-    {
-      "symbol": "GALAUSDT",
-      "volume_vs_30d": 4.5,
-      "price_7d_pct": -0.1,
-      "volume_24h_usdt": 5734736
-    },
-    {
-      "symbol": "NOTUSDT",
-      "volume_vs_30d": 3.0,
-      "price_7d_pct": -2.4,
-      "volume_24h_usdt": 3761138
+      "symbol": "CATIUSDT",
+      "volume_vs_30d": 3.9,
+      "price_7d_pct": 23.2,
+      "volume_24h_usdt": 5823987
     }
   ],
   "unlocks": [],
   "redflags": [],
   "fear_greed": {
-    "value": 15,
+    "value": 12,
     "label": "Extreme Fear"
   },
   "notes": []
