@@ -1,31 +1,43 @@
 {
-  "run_at": "2026-12-29T00:51:10.190738+00:00",
+  "run_at": "2026-12-30T12:43:58.957963+00:00",
   "new_listings": [],
   "halted": [],
   "surges": [
     {
-      "symbol": "BELUSDT",
-      "volume_vs_30d": 13.1,
-      "price_7d_pct": 9.3,
-      "volume_24h_usdt": 5581336
+      "symbol": "BANANAUSDT",
+      "volume_vs_30d": 54.5,
+      "price_7d_pct": 73.4,
+      "volume_24h_usdt": 39635330
     },
     {
-      "symbol": "HOLOUSDT",
-      "volume_vs_30d": 13.1,
-      "price_7d_pct": 16.7,
-      "volume_24h_usdt": 3990675
+      "symbol": "REDUSDT",
+      "volume_vs_30d": 34.6,
+      "price_7d_pct": 78.1,
+      "volume_24h_usdt": 18048416
     },
     {
-      "symbol": "HOMEUSDT",
-      "volume_vs_30d": 8.5,
-      "price_7d_pct": 88.1,
-      "volume_24h_usdt": 65390837
+      "symbol": "CETUSUSDT",
+      "volume_vs_30d": 20.5,
+      "price_7d_pct": 9.9,
+      "volume_24h_usdt": 13740323
     },
     {
-      "symbol": "BANKUSDT",
-      "volume_vs_30d": 8.1,
-      "price_7d_pct": 32.1,
-      "volume_24h_usdt": 13484305
+      "symbol": "ARKMUSDT",
+      "volume_vs_30d": 13.4,
+      "price_7d_pct": 3.1,
+      "volume_24h_usdt": 3840667
+    },
+    {
+      "symbol": "YBUSDT",
+      "volume_vs_30d": 11.1,
+      "price_7d_pct": 7.0,
+      "volume_24h_usdt": 8382471
+    },
+    {
+      "symbol": "SUPERUSDT",
+      "volume_vs_30d": 8.4,
+      "price_7d_pct": 18.6,
+      "volume_24h_usdt": 6546780
     },
     {
       "symbol": "PNUTUSDT",
@@ -34,22 +46,52 @@
       "volume_24h_usdt": 6210593
     },
     {
-      "symbol": "FRAXUSDT",
-      "volume_vs_30d": 4.3,
-      "price_7d_pct": 24.7,
-      "volume_24h_usdt": 11129763
+      "symbol": "HOMEUSDT",
+      "volume_vs_30d": 5.4,
+      "price_7d_pct": 69.5,
+      "volume_24h_usdt": 49734174
     },
     {
-      "symbol": "CATIUSDT",
-      "volume_vs_30d": 3.9,
-      "price_7d_pct": 23.2,
-      "volume_24h_usdt": 5823987
+      "symbol": "SAGAUSDT",
+      "volume_vs_30d": 5.4,
+      "price_7d_pct": -12.0,
+      "volume_24h_usdt": 5400227
+    },
+    {
+      "symbol": "BANKUSDT",
+      "volume_vs_30d": 3.6,
+      "price_7d_pct": 30.2,
+      "volume_24h_usdt": 7849984
+    },
+    {
+      "symbol": "PENGUUSDT",
+      "volume_vs_30d": 3.5,
+      "price_7d_pct": 8.7,
+      "volume_24h_usdt": 8619694
+    },
+    {
+      "symbol": "ZAMAUSDT",
+      "volume_vs_30d": 3.4,
+      "price_7d_pct": 13.7,
+      "volume_24h_usdt": 6917542
+    },
+    {
+      "symbol": "TAOUSDT",
+      "volume_vs_30d": 3.2,
+      "price_7d_pct": -7.7,
+      "volume_24h_usdt": 45167816
+    },
+    {
+      "symbol": "DASHUSDT",
+      "volume_vs_30d": 3.2,
+      "price_7d_pct": 12.7,
+      "volume_24h_usdt": 9166501
     }
   ],
   "unlocks": [],
   "redflags": [],
   "fear_greed": {
-    "value": 12,
+    "value": 10,
     "label": "Extreme Fear"
   },
   "notes": []
