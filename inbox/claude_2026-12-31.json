@@ -1,0 +1,76 @@
+{
+  "cards": [
+    {
+      "area": "momentum",
+      "symbol": "BANANAUSDT",
+      "mechanism": "Rule-based momentum after a volume surge.",
+      "catalyst": "momentum: volume 54.5x its 30-day average, 73.4% over 7 days",
+      "catalyst_date": "2026-12-30",
+      "entry": {
+        "type": "market"
+      },
+      "invalidation_price": 3.812,
+      "target_price": 5.082,
+      "time_limit_days": 5,
+      "sources": [
+        "https://api.coingecko.com/api/v3/coins/banana-gun/tickers?exchange_ids=binance",
+        "https://api.coingecko.com/api/v3/simple/price?ids=banana-gun,redstone-oracles,cetus-protocol&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
+        "https://www.binance.com/en/support/announcement/list/161",
+        "https://dropstab.com/coins/banana-gun/vesting"
+      ],
+      "author": "claude",
+      "confidence": 0.35,
+      "notes": "price used: 4.235 USDT, Binance BANANAUSDT last trade as relayed by https://api.coingecko.com/api/v3/coins/banana-gun/tickers?exchange_ids=binance (last_traded_at 2026-12-31T05:36:59+00:00, checked 05:39 UTC; ticker not stale). CoinGecko simple price cross-check: 4.25 USD, -22.9% over 24h (https://api.coingecko.com/api/v3/simple/price?ids=banana-gun,redstone-oracles,cetus-protocol&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true)\nunlock: 2027-01-11, 0.14% of supply\nThe unlock date is worked out from dropstab's 'unlock in 11 days' (team tokens); another box on the page shows a zero countdown, so the date is uncertain. No delisting notice naming this coin on the first page of https://www.binance.com/en/support/announcement/list/161.",
+      "price": 4.235,
+      "shortlist_run_at": "2026-12-30T12:43:58.957963+00:00"
+    },
+    {
+      "area": "momentum",
+      "symbol": "REDUSDT",
+      "mechanism": "Rule-based momentum after a volume surge.",
+      "catalyst": "momentum: volume 34.6x its 30-day average, 78.1% over 7 days",
+      "catalyst_date": "2026-12-30",
+      "entry": {
+        "type": "market"
+      },
+      "invalidation_price": 0.10901,
+      "target_price": 0.14534,
+      "time_limit_days": 5,
+      "sources": [
+        "https://api.coingecko.com/api/v3/coins/redstone-oracles/tickers?exchange_ids=binance",
+        "https://api.coingecko.com/api/v3/simple/price?ids=banana-gun,redstone-oracles,cetus-protocol&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
+        "https://www.binance.com/en/support/announcement/list/161",
+        "https://dropstab.com/coins/redstone/vesting"
+      ],
+      "author": "claude",
+      "confidence": 0.35,
+      "notes": "price used: 0.12112 USDT, Binance REDUSDT last trade as relayed by https://api.coingecko.com/api/v3/coins/redstone-oracles/tickers?exchange_ids=binance (last_traded_at 2026-12-31T05:36:59+00:00, checked 05:39 UTC; ticker not stale). CoinGecko simple price cross-check: 0.121167 USD, +53.5% over 24h (https://api.coingecko.com/api/v3/simple/price?ids=banana-gun,redstone-oracles,cetus-protocol&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true)\nunlock: 2027-01-01, 0.13% of supply\nThe date is worked out from dropstab's 'Unlock Tomorrow'. Search results list a similar-sized release every day in January 2027, so this looks like a daily drip. No delisting notice naming this coin on the first page of https://www.binance.com/en/support/announcement/list/161.",
+      "price": 0.12112,
+      "shortlist_run_at": "2026-12-30T12:43:58.957963+00:00"
+    },
+    {
+      "area": "momentum",
+      "symbol": "CETUSUSDT",
+      "mechanism": "Rule-based momentum after a volume surge.",
+      "catalyst": "momentum: volume 20.5x its 30-day average, 9.9% over 7 days",
+      "catalyst_date": "2026-12-30",
+      "entry": {
+        "type": "market"
+      },
+      "invalidation_price": 0.01286,
+      "target_price": 0.01715,
+      "time_limit_days": 5,
+      "sources": [
+        "https://api.coingecko.com/api/v3/coins/cetus-protocol/tickers?exchange_ids=binance",
+        "https://api.coingecko.com/api/v3/simple/price?ids=banana-gun,redstone-oracles,cetus-protocol&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
+        "https://www.binance.com/en/support/announcement/list/161",
+        "https://dropstab.com/coins/cetus-protocol/vesting"
+      ],
+      "author": "claude",
+      "confidence": 0.35,
+      "notes": "price used: 0.01429 USDT, Binance CETUSUSDT last trade as relayed by https://api.coingecko.com/api/v3/coins/cetus-protocol/tickers?exchange_ids=binance (last_traded_at 2026-12-31T05:36:59+00:00, checked 05:39 UTC; ticker not stale). CoinGecko simple price cross-check: 0.01428231 USD, -19.4% over 24h (https://api.coingecko.com/api/v3/simple/price?ids=banana-gun,redstone-oracles,cetus-protocol&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true)\nunlock: none found\ndropstab shows the last tracked unlock on 2026-05-10, with 48% of supply marked untracked. No delisting notice naming this coin on the first page of https://www.binance.com/en/support/announcement/list/161.",
+      "price": 0.01429,
+      "shortlist_run_at": "2026-12-30T12:43:58.957963+00:00"
+    }
+  ]
+}
