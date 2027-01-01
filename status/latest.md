@@ -1,7 +1,7 @@
-# Edge lab status, 2026-12-30T23:07 UTC
+# Edge lab status, 2027-01-01T13:06 UTC
 
 - Kill switch: off
-- Paper equity ~50.00 USDT, cash 50.00, deposited 50.00
+- Paper equity ~70.00 USDT, cash 70.00, deposited 70.00
 
 ## Open or waiting bets
 
